@@ -14,6 +14,12 @@
 **단점**은 변화를 감지하고 **화면을 업데이트하는 코드를 매번 작성해야 한다.**
 ![데이터 바인딩](https://i.stack.imgur.com/iz4Hs.png)
 
+### 컴포넌트 단위 개발
+컴포넌트는 UI를 구성하는 **개별적인 뷰의 단위**로 이를 통해 **개발의 생산성과 유지보수가 용이**해진다.
+
+### JSX
+JSX는 Javascript + XML로 JS의 확장 구문으로 HTML과 문법이 유사.
+
 ## Reference
 - [https://velopert.com/3236](https://velopert.com/3236)
 - [https://velog.io/@sunaaank/data-binding](https://velog.io/@sunaaank/data-binding)
