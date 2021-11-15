@@ -5,6 +5,6 @@ Welcome to the Dev-Note!
 - Algorithm
 - Data Science
 - NLP
-  - [How to Learn NLP](https://github.com/FacerAin/Dev-Note/wiki/How-to-Learn-NLP)
+  - [NLP-ROADMAP](https://github.com/FacerAin/Dev-Note/wiki/NLP-ROADMAP)
 - Career
 - ETC
