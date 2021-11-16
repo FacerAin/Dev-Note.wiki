@@ -5,4 +5,5 @@
 ## 특징
 간편하게 구현할 수 있지만, 단어의 개수가 많아질 수록 **차원의 크기가 매우 커진다는 단점**이 있다. (희소 벡터, 차원의 저주)  
 또한 단어 벡터가 **단어의 의미를 내포하고 있지 않다.**
-- [https://www.google.com/url?sa=i&url=https%3A%2F%2Ftowardsdatascience.com%2Fbuilding-a-one-hot-encoding-layer-with-tensorflow-f907d686bf39&psig=AOvVaw2Q151ER6hxCfmhbAei_RPj&ust=1637156240463000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCLjQprOAnfQCFQAAAAAdAAAAABAD](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftowardsdatascience.com%2Fbuilding-a-one-hot-encoding-layer-with-tensorflow-f907d686bf39&psig=AOvVaw2Q151ER6hxCfmhbAei_RPj&ust=1637156240463000&source=images&cd=vfe&ved=0CAgQjRxqFwoTCLjQprOAnfQCFQAAAAAdAAAAABAD)
+- [https://towardsdatascience.com/building-a-one-hot-encoding-layer-with-tensorflow-f907d686bf39](https://towardsdatascience.com/building-a-one-hot-encoding-layer-with-tensorflow-f907d686bf39)
+- [http://ai4school.org/?page_id=2407](http://ai4school.org/?page_id=2407)
