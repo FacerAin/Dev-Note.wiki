@@ -1,4 +1,4 @@
-## TF-IDF(Term Frequency-Inverse Document Frequency) 한줄 요약
+## TF-IDF(Term Frequency-Inverse Document Frequency)
 TF-IDF는 출현 빈도를 사용하여 어떤 단어 x가 문서 y 내에서 **얼마나 중요한지** 나타내는 수치
 ![TF-IDF](https://miro.medium.com/max/1200/1*qQgnyPLDIkUmeZKN2_ZWbQ.png)
 
