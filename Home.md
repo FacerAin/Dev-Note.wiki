@@ -7,5 +7,6 @@ Welcome to the Dev-Note!
 - Data Science
 - NLP
   - [NLP-ROADMAP](https://github.com/FacerAin/Dev-Note/wiki/NLP-ROADMAP)
+  - [TFIDF](https://github.com/FacerAin/Dev-Note/wiki/TFIDF)
 - Career
 - ETC
